@@ -519,3 +519,6 @@ This project is licensed under the [MIT License](LICENSE).
 
 <!-- handsoff-issue-835 -->
 - #835: Add batch-verify.ts buildFairQueue and resolveBatchVerifyConcurrency tests
+
+<!-- handsoff-issue-829 -->
+- #829: Add address-anomaly.ts checkWalletReuseAnomaly and checkMultiAccountAnomaly unit tests
