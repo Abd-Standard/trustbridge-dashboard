@@ -10,7 +10,7 @@ const ED25519_PUBLIC_KEY_VERSION = 6 << 3;
  * every address would look invalid.
  */
 export function isValidGAddress(address: string): boolean {
-  const trimmed = address.trim();
+  const trimmed = normalizeGAddress(address);
   if (!/^G[A-Z2-7]{55}$/.test(trimmed)) return false;
 
   // 56 base32 characters are exactly 35 bytes: version, 32-byte key, CRC16.
@@ -42,5 +42,5 @@ export function isValidGAddress(address: string): boolean {
 }
 
 export function normalizeGAddress(address: string): string {
-  return address.trim();
+  return address.trim().toUpperCase();
 }
